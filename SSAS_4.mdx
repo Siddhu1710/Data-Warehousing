@@ -1,0 +1,5 @@
+SELECT [Measures].[Loan Count] ON COLUMNS,
+FILTER([Staff].[Branch].[Branch].MEMBERS * [Book].[Genre].[Genre].MEMBERS,
+([Measures].[Loan Count], [Date].[Year].[2025]) > 2) ON ROWS
+FROM [Riverside Loans]
+WHERE ([Date].[Year].[2025])

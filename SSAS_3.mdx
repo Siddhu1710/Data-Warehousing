@@ -1,0 +1,4 @@
+SELECT NON EMPTY [Date].[Year].[Year].MEMBERS ON COLUMNS,
+[Book].[Books by Genre].[Genre].[Technology].CHILDREN ON ROWS
+FROM [Riverside Loans]
+WHERE ([Measures].[Loan Count])

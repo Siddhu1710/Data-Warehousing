@@ -1,0 +1,4 @@
+SELECT [Measures].[Late Fee] ON COLUMNS,
+NON EMPTY [Date].[Year].[Year].MEMBERS * [Staff].[Branch].[Branch].MEMBERS ON ROWS
+FROM [Riverside Loans]
+WHERE ([Member].[City].[Aberdeen])
